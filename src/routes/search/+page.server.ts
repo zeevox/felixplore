@@ -101,27 +101,18 @@ export const load: PageServerLoad<SearchPageData> = async ({ url, depends }) => 
       SvelteKitError(500, "An internal error occurred while preparing articles. Please try again.");
     }
   })();
+  // A streamed promise that rejects before rendering starts crashes Node unless already handled:
+  // https://svelte.dev/docs/kit/load#Streaming-with-promises
+  articlesPromise.catch(() => {});
 
-  try {
-    return {
-      articles: articlesPromise,
-      searchQuery,
-      currentPage,
-      sortOrder: currentSortOrder,
-      startYear: currentStartYear,
-      endYear: currentEndYear,
-    };
-  } catch (err: unknown) {
-    if (isRedirect(err)) {
-      throw err;
-    }
-    if (err && typeof err === "object" && "status" in err && "body" in err) {
-      // HttpError
-      throw err;
-    }
-    console.error("Unexpected error in search load function structure:", err);
-    SvelteKitError(500, "Could not process search request due to a server configuration issue.");
-  }
+  return {
+    articles: articlesPromise,
+    searchQuery,
+    currentPage,
+    sortOrder: currentSortOrder,
+    startYear: currentStartYear,
+    endYear: currentEndYear,
+  };
 };
 
 export const actions: Actions = {

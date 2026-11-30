@@ -85,6 +85,9 @@ export const load: PageServerLoad<TrendsPageData> = ({ url }) => {
       );
     }
   })();
+  // A streamed promise that rejects before rendering starts crashes Node unless already handled:
+  // https://svelte.dev/docs/kit/load#Streaming-with-promises
+  trendData.catch(() => {});
 
   return {
     query: queryParam,
