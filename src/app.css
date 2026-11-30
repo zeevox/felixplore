@@ -7,38 +7,38 @@
 
 @source '../node_modules/@skeletonlabs/skeleton-svelte/dist';
 
-/* The package's own 700-italic.css points at the upright Bold, so declare the faces here. */
+/*! URW Classic Sans (c) URW++, redistributed unmodified under the Aladdin Free Public License, /licences/AFPL.txt */
 @font-face {
   font-family: "URW Classic Sans";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("../node_modules/@ksilvennoinen/urw-classicsans/files/URWClassicSans-Regular.woff2")
-    format("woff2");
+  src: url("../node_modules/@ksilvennoinen/urw-classicsans/files/URWClassicSans-Regular.ttf")
+    format("truetype");
 }
 @font-face {
   font-family: "URW Classic Sans";
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url("../node_modules/@ksilvennoinen/urw-classicsans/files/URWClassicSans-RegularIt.woff2")
-    format("woff2");
+  src: url("../node_modules/@ksilvennoinen/urw-classicsans/files/URWClassicSans-RegularIt.ttf")
+    format("truetype");
 }
 @font-face {
   font-family: "URW Classic Sans";
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("../node_modules/@ksilvennoinen/urw-classicsans/files/URWClassicSans-Bold.woff2")
-    format("woff2");
+  src: url("../node_modules/@ksilvennoinen/urw-classicsans/files/URWClassicSans-Bold.ttf")
+    format("truetype");
 }
 @font-face {
   font-family: "URW Classic Sans";
   font-style: italic;
   font-weight: 700;
   font-display: swap;
-  src: url("../node_modules/@ksilvennoinen/urw-classicsans/files/URWClassicSans-BoldItalic.woff2")
-    format("woff2");
+  src: url("../node_modules/@ksilvennoinen/urw-classicsans/files/URWClassicSans-BoldItalic.ttf")
+    format("truetype");
 }
 
 /* Newspaper furniture: a heavy rule over a hairline, as under a nameplate. */

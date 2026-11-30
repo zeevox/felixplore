@@ -1,4 +1,4 @@
-<main class="mx-auto flex min-h-[85dvh] max-w-2xl flex-col justify-center px-4 py-12">
+<main class="mx-auto flex min-h-dvh max-w-2xl flex-col justify-center px-4 py-12">
   <header class="text-center">
     <div class="rule-heavy"></div>
     <h1 class="nameplate py-4 text-6xl sm:text-8xl">Felixplore</h1>
