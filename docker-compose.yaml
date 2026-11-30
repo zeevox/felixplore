@@ -9,12 +9,10 @@ services:
       POSTGRES_USER: felixplore
       POSTGRES_PASSWORD: postgres
       POSTGRES_DB: felixplore
-    ports:
-      - 5432:5432
     networks:
       - felixplore
     volumes:
-      - postgres-data:/var/lib/postgresql/data
+      - ./pgdata:/var/lib/postgresql/data
 
   frontend:
     build:
@@ -40,10 +38,8 @@ services:
       - "traefik.enable=true"
       - "traefik.http.routers.felixplore-frontend.rule=Host(`explore.felixonline.co.uk`)"
 
-volumes:
-  postgres-data:
-
 networks:
   felixplore:
+    external: true
   web:
     external: true
