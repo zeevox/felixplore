@@ -49,11 +49,6 @@ CREATE TABLE embedding_cache_gemini_001 (
  * or null if embedding fails, the SDK is not initialized, or the input text is empty.
  */
 export async function getQueryEmbedding(text: string): Promise<number[] | null> {
-  if (!genAI) {
-    console.error("Google GenAI SDK not initialized. Cannot generate embedding.");
-    return null;
-  }
-
   if (!text || text.trim() === "") {
     console.warn("Input text for embedding is empty.");
     return null;
@@ -86,6 +81,11 @@ export async function getQueryEmbedding(text: string): Promise<number[] | null> 
       });
 
       return cachedEntry.embedding;
+    }
+
+    if (!genAI) {
+      console.error("Google GenAI SDK not initialized. Cannot generate embedding.");
+      return null;
     }
 
     // Not in cache, generate embedding via API
