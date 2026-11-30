@@ -2,7 +2,7 @@
   --text-scaling: 1.067;
   --base-font-color: var(--color-surface-950);
   --base-font-color-dark: var(--color-surface-50);
-  --base-font-family: Optima, Candara, "Noto Sans", source-sans-pro, sans-serif;
+  --base-font-family: "URW Classic Sans", Univers, "Helvetica Neue", Arial, sans-serif;
   --base-font-size: inherit;
   --base-line-height: inherit;
   --base-font-weight: normal;
@@ -10,9 +10,7 @@
   --base-letter-spacing: 0em;
   --heading-font-color: inherit;
   --heading-font-color-dark: inherit;
-  --heading-font-family:
-    Superclarendon, "Bookman Old Style", "URW Bookman", "URW Bookman L", "Georgia Pro", Georgia,
-    serif;
+  --heading-font-family: var(--base-font-family);
   --heading-font-weight: bold;
   --heading-font-style: normal;
   --heading-letter-spacing: inherit;
@@ -29,12 +27,12 @@
   --anchor-text-decoration-active: none;
   --anchor-text-decoration-focus: none;
   --spacing: 0.25rem;
-  --radius-base: 9999rem;
-  --radius-container: 0.75rem;
+  --radius-base: 0;
+  --radius-container: 0;
   --default-border-width: 1px;
   --default-divide-width: 1px;
   --default-ring-width: 1px;
-  --body-background-color: var(--color-surface-100);
+  --body-background-color: var(--color-surface-50);
   --body-background-color-dark: var(--color-surface-950);
   --color-primary-50: oklch(95.71% 0.02 21.44deg);
   --color-primary-100: oklch(88.41% 0.05 19.73deg);
@@ -180,17 +178,17 @@
   --color-error-contrast-800: var(--color-error-contrast-light);
   --color-error-contrast-900: var(--color-error-contrast-light);
   --color-error-contrast-950: var(--color-error-contrast-light);
-  --color-surface-50: oklch(98.28% 0.01 84.52deg);
-  --color-surface-100: oklch(96.23% 0.01 81.76deg);
-  --color-surface-200: oklch(94.12% 0.01 81.76deg);
-  --color-surface-300: oklch(92.25% 0.01 86.79deg);
-  --color-surface-400: oklch(90.12% 0.01 86.79deg);
-  --color-surface-500: oklch(88.04% 0.01 84.55deg);
-  --color-surface-600: oklch(77.46% 0.01 82.37deg);
-  --color-surface-700: oklch(66.54% 0.01 76.55deg);
-  --color-surface-800: oklch(55.26% 0.01 87.48deg);
-  --color-surface-900: oklch(43.25% 0.01 80.68deg);
-  --color-surface-950: oklch(30.29% 0.01 75.26deg);
+  --color-surface-50: oklch(96.5% 0.012 85);
+  --color-surface-100: oklch(94.5% 0.012 85);
+  --color-surface-200: oklch(91% 0.012 84);
+  --color-surface-300: oklch(86% 0.011 83);
+  --color-surface-400: oklch(76% 0.01 82);
+  --color-surface-500: oklch(64% 0.01 80);
+  --color-surface-600: oklch(53% 0.01 78);
+  --color-surface-700: oklch(42% 0.01 76);
+  --color-surface-800: oklch(32% 0.01 75);
+  --color-surface-900: oklch(24% 0.01 75);
+  --color-surface-950: oklch(18% 0.01 75);
   --color-surface-contrast-dark: var(--color-surface-950);
   --color-surface-contrast-light: var(--color-surface-50);
   --color-surface-contrast-50: var(--color-surface-contrast-dark);
@@ -200,7 +198,7 @@
   --color-surface-contrast-400: var(--color-surface-contrast-dark);
   --color-surface-contrast-500: var(--color-surface-contrast-dark);
   --color-surface-contrast-600: var(--color-surface-contrast-dark);
-  --color-surface-contrast-700: var(--color-surface-contrast-dark);
+  --color-surface-contrast-700: var(--color-surface-contrast-light);
   --color-surface-contrast-800: var(--color-surface-contrast-light);
   --color-surface-contrast-900: var(--color-surface-contrast-light);
   --color-surface-contrast-950: var(--color-surface-contrast-light);
